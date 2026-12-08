@@ -15,17 +15,5 @@ class AggressiveCows{
      }
      return ans;
     }
-    public static boolean canWePlace(int []arr,int distance,int cow){
-      int last=arr[0],countCow=1;
-      for(int i=1;i<arr.length;i++){
-         if(arr[i]-last >= distance){
-            countCow++;
-            last=arr[i];
-         }
-         if(countCow==cow){
-            return true;
-         }
-      }
-      return false;
-    }
+
  
